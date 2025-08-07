@@ -1,0 +1,1 @@
+export const EXIF_TAGS = {}; export const IFD_TYPES = {};

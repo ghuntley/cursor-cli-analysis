@@ -1,0 +1,30 @@
+# Development overrides for docker-compose.yml
+version: '3.8'
+
+services:
+  webcrack-app:
+    build:
+      target: builder  # Use builder stage for development
+    environment:
+      - NODE_ENV=development
+      - DEBUG=*
+      - HOT_RELOAD=true
+    volumes:
+      # Enable live code reloading
+      - .:/app
+      - /app/node_modules
+      - ./logs:/app/logs
+    command: ["npm", "run", "dev"]
+    stdin_open: true
+    tty: true
+
+  postgres:
+    environment:
+      POSTGRES_DB: webcrack_dev
+      POSTGRES_USER: dev
+      POSTGRES_PASSWORD: dev123
+    volumes:
+      - ./docker/postgres/dev-init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+
+  redis:
+    command: redis-server --save 20 1 --loglevel warning

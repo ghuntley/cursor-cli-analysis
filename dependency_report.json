@@ -1,0 +1,177 @@
+{
+  "timestamp": "2025-08-07T23:00:23.031Z",
+  "summary": {
+    "totalIssues": 22,
+    "criticalIssues": 12,
+    "fixedFiles": 0
+  },
+  "issues": {
+    "missing_dependency": [
+      {
+        "type": "missing_dependency",
+        "file": "fix_dependencies.js",
+        "line": 478,
+        "dependency": "./filesystem.js",
+        "resolvedPath": "/home/ghuntley/cursor/32c684dc5c8a0e364043db77d4e5b9a5dc1e2d3b/webcrack_output/filesystem.js",
+        "message": "Missing dependency: ./filesystem.js"
+      },
+      {
+        "type": "missing_dependency",
+        "file": "fix_dependencies.js",
+        "line": 479,
+        "dependency": "./filesystem.js",
+        "resolvedPath": "/home/ghuntley/cursor/32c684dc5c8a0e364043db77d4e5b9a5dc1e2d3b/webcrack_output/filesystem.js",
+        "message": "Missing dependency: ./filesystem.js"
+      },
+      {
+        "type": "missing_dependency",
+        "file": "fix_dependencies.js",
+        "line": 484,
+        "dependency": "./module_225.js",
+        "resolvedPath": "/home/ghuntley/cursor/32c684dc5c8a0e364043db77d4e5b9a5dc1e2d3b/webcrack_output/module_225.js",
+        "message": "Missing dependency: ./module_225.js"
+      },
+      {
+        "type": "missing_dependency",
+        "file": "fix_dependencies.js",
+        "line": 485,
+        "dependency": "./module_226.js",
+        "resolvedPath": "/home/ghuntley/cursor/32c684dc5c8a0e364043db77d4e5b9a5dc1e2d3b/webcrack_output/module_226.js",
+        "message": "Missing dependency: ./module_226.js"
+      },
+      {
+        "type": "missing_dependency",
+        "file": "fix_dependencies.js",
+        "line": 486,
+        "dependency": "./module_227.js",
+        "resolvedPath": "/home/ghuntley/cursor/32c684dc5c8a0e364043db77d4e5b9a5dc1e2d3b/webcrack_output/module_227.js",
+        "message": "Missing dependency: ./module_227.js"
+      },
+      {
+        "type": "missing_dependency",
+        "file": "fix_dependencies.js",
+        "line": 487,
+        "dependency": "./module_228.js",
+        "resolvedPath": "/home/ghuntley/cursor/32c684dc5c8a0e364043db77d4e5b9a5dc1e2d3b/webcrack_output/module_228.js",
+        "message": "Missing dependency: ./module_228.js"
+      },
+      {
+        "type": "missing_dependency",
+        "file": "fix_dependencies.js",
+        "line": 488,
+        "dependency": "./module_229.js",
+        "resolvedPath": "/home/ghuntley/cursor/32c684dc5c8a0e364043db77d4e5b9a5dc1e2d3b/webcrack_output/module_229.js",
+        "message": "Missing dependency: ./module_229.js"
+      },
+      {
+        "type": "missing_dependency",
+        "file": "fix_dependencies.js",
+        "line": 489,
+        "dependency": "./module_230.js",
+        "resolvedPath": "/home/ghuntley/cursor/32c684dc5c8a0e364043db77d4e5b9a5dc1e2d3b/webcrack_output/module_230.js",
+        "message": "Missing dependency: ./module_230.js"
+      },
+      {
+        "type": "missing_dependency",
+        "file": "src/image/exif/parser.js",
+        "line": 1,
+        "dependency": "../../../utils/jpeg-parser.js",
+        "resolvedPath": "/home/ghuntley/cursor/32c684dc5c8a0e364043db77d4e5b9a5dc1e2d3b/webcrack_output/utils/jpeg-parser.js",
+        "message": "Missing dependency: ../../../utils/jpeg-parser.js"
+      },
+      {
+        "type": "missing_dependency",
+        "file": "src/image/exif/parser.js",
+        "line": 2,
+        "dependency": "../../../utils/ifd-parser.js",
+        "resolvedPath": "/home/ghuntley/cursor/32c684dc5c8a0e364043db77d4e5b9a5dc1e2d3b/webcrack_output/utils/ifd-parser.js",
+        "message": "Missing dependency: ../../../utils/ifd-parser.js"
+      },
+      {
+        "type": "missing_dependency",
+        "file": "src/image/exif/value-converter.js",
+        "line": 1,
+        "dependency": "../../../utils/date-parser.js",
+        "resolvedPath": "/home/ghuntley/cursor/32c684dc5c8a0e364043db77d4e5b9a5dc1e2d3b/webcrack_output/utils/date-parser.js",
+        "message": "Missing dependency: ../../../utils/date-parser.js"
+      },
+      {
+        "type": "missing_dependency",
+        "file": "src/image/exif/value-converter.js",
+        "line": 2,
+        "dependency": "../../../constants/exif.js",
+        "resolvedPath": "/home/ghuntley/cursor/32c684dc5c8a0e364043db77d4e5b9a5dc1e2d3b/webcrack_output/constants/exif.js",
+        "message": "Missing dependency: ../../../constants/exif.js"
+      }
+    ],
+    "cryptic_require": [
+      {
+        "type": "cryptic_require",
+        "file": "scripts/build.js",
+        "line": 3,
+        "requirement": "fs",
+        "message": "Cryptic require statement: require('fs') - needs proper module resolution"
+      },
+      {
+        "type": "cryptic_require",
+        "file": "scripts/deploy.js",
+        "line": 3,
+        "requirement": "fs",
+        "message": "Cryptic require statement: require('fs') - needs proper module resolution"
+      },
+      {
+        "type": "cryptic_require",
+        "file": "scripts/lint.js",
+        "line": 3,
+        "requirement": "fs",
+        "message": "Cryptic require statement: require('fs') - needs proper module resolution"
+      },
+      {
+        "type": "cryptic_require",
+        "file": "scripts/package.js",
+        "line": 3,
+        "requirement": "fs",
+        "message": "Cryptic require statement: require('fs') - needs proper module resolution"
+      },
+      {
+        "type": "cryptic_require",
+        "file": "scripts/publish.js",
+        "line": 3,
+        "requirement": "fs",
+        "message": "Cryptic require statement: require('fs') - needs proper module resolution"
+      },
+      {
+        "type": "cryptic_require",
+        "file": "scripts/test.js",
+        "line": 3,
+        "requirement": "fs",
+        "message": "Cryptic require statement: require('fs') - needs proper module resolution"
+      },
+      {
+        "type": "cryptic_require",
+        "file": "src/websocket/server/index.js",
+        "line": 18,
+        "requirement": "ws",
+        "message": "Cryptic require statement: require('ws') - needs proper module resolution"
+      }
+    ],
+    "syntax_error": [
+      {
+        "type": "syntax_error",
+        "file": "deobfuscated.js",
+        "message": "Unbalanced ( brackets in entry point"
+      },
+      {
+        "type": "syntax_error",
+        "file": "deobfuscated.js",
+        "message": "Unbalanced [ brackets in entry point"
+      },
+      {
+        "type": "syntax_error",
+        "file": "deobfuscated.js",
+        "message": "Unbalanced { brackets in entry point"
+      }
+    ]
+  },
+  "fixedFiles": []
+}

@@ -1,0 +1,1 @@
+export function validateData(data, schema) { return { valid: true }; }
